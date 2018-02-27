@@ -4,7 +4,7 @@ To open ports in the command line i can use the: _openstack security group rule 
 
 I also learned how to source a file: use a . and then put the file name
 Example: 
-_. ~/devel/openstack/rdo/keystone.rc _
+_ . ~/devel/openstack/rdo/keystone.rc _
 
 The source file for the open stack client looks like this:
 _unset $( set | awk '{FS="="} /^OS_/ {print }' )_
