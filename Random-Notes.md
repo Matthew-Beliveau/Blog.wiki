@@ -11,11 +11,17 @@ The source file for the open stack client looks like this:
 _unset $( set | awk '{FS="="} /^OS_/ {print }' )_
 
 _export OS_AUTH_URL=https://phx2.cloud.rdoproject.org:$port_
+
 _export OS_USERNAME=username_
+
 _export OS_PASSWORD=password_
+
 _export OS_USER_DOMAIN_NAME=default_
+
 _export OS_PROJECT_DOMAIN_NAME=Default_
+
 _export OS_PROJECT_NAME=username_
+
 _export OS_IDENTITY_API_VERSION=3_
 
 
