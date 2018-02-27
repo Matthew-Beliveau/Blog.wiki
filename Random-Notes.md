@@ -7,6 +7,7 @@ Example:
 _ . ~/devel/openstack/rdo/keystone.rc _
 
 The source file for the open stack client looks like this:
+
 _unset $( set | awk '{FS="="} /^OS_/ {print }' )_
 
 _export OS_AUTH_URL=https://phx2.cloud.rdoproject.org:$port_
