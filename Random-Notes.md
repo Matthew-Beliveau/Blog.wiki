@@ -1,5 +1,5 @@
 Leaving a few commands here so I can remember what I did today later on. 
-In openstack I need to open certain ports for IPA to work on my laptop.
+In openstack I need to open certain ports for IPA to work on my host machine.
 To open ports in the command line i can use the: _openstack security group rule create default --protocol tcp --dst-port 88:88 --remote-ip 0.0.0.0/0_ command
 
 I also learned how to source a file: use a . and then put the file name
