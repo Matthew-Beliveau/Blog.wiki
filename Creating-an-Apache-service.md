@@ -41,4 +41,8 @@ Then install the client:
 
 `sudo ipa-client-install --fixed-primary --server (server) --domain (domain) --principal admin --password (password) --unattended`
 
+I then used ipa-getcert using 
 
+`sudo ipa-getcert request -f /etc/pki/tls/certs/localhost.crt -K HTTP/``hostname`` -N CN=``hostname``,O=KEYCLOAK.TEST -g 2048 -l /etc/pki/tls/private/localhost.key`
+
+Get rid of the extra `'s on the hostnames
