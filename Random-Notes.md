@@ -24,4 +24,4 @@ _export OS_PROJECT_NAME=username_
 
 _export OS_IDENTITY_API_VERSION=3_
 
-
+keep checking to /etc/resol.conf if something changes then something went wrong.
