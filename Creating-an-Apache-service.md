@@ -17,7 +17,7 @@ Make sure it is executable as a CGI script:
 
 `sudo yum install /usr/sbin/semanage -y`
 
-`sudo semanage fcontext -a -t httpd_sys_script_exect_t '/var/www/app\.cgi'`
+`sudo semanage fcontext -a -t httpd_sys_script_exec_t '/var/www/app\.cgi'`
 
 `restorecon -rvv /var/www/app.cgi`
 
